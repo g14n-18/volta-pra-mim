@@ -1,0 +1,42 @@
+
+
+* {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;    }
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: #a3ceff;
+    width: 100%;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-decoration: none;
+}
+
+ .container {
+            
+            display: flex;
+            flex-direction: column;
+            text-align: justify;
+            align-items: center;
+            gap: 75px;
+            max-width: 500px;
+            margin: 50px;
+            text-decoration: none;
+
+        }
+
+.shakespeare{
+        font-style: italic;
+}
+
+.abril{
+        font-size: 15px;
+}
+
+

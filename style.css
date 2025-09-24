@@ -1,0 +1,152 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;    }
+
+        body {
+            width: 100%;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-image: url(ChatGPT\ Image\ 1\ de\ ago.\ de\ 2025\,\ 23_23_46.png);
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        .container {
+            
+            display: flex;
+            flex-direction: column;
+            text-align: justify;
+            align-items: center;
+            gap: 75px;
+            max-width: 500px;
+            margin: 50px;
+
+        }
+        
+        .paragrafo1{
+            font-size: 18px;
+            background:#f7b7b7;
+            padding: 10px 25px;
+            border-radius: 8px;
+            box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+
+        }
+
+        .paragrafo2{
+            font-size: 18px;
+            color: #f7b7b7;
+            background:#849afa;
+            padding: 10px 25px;
+            border-radius: 8px;
+            box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+
+        }
+
+        .paragrafo3{
+            font-size: 18px;
+            background: #f7b7b7;
+            padding: 10px 25px;
+            border-radius: 8px;
+            box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+
+        }
+        
+        .pedido {
+            background:#f7b7b7;
+            padding: 10px 25px;
+            border-radius: 8px;
+            box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+            font-size:small;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        }
+
+       
+
+        .btn a {
+            text-decoration: none;
+            color: #fff;
+            background:#2a43af;
+            padding: 10px 25px;
+            border-radius: 8px;
+            box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+            text-align: center;
+
+        }
+
+        .b{
+            padding: 10px 25px;
+            border-radius: 8px;
+            box-shadow: 0.5rem 1rem 3rem hsl(0, 0%, 0%, 0.3);
+        }
+
+        .hiperlink1 a {
+            display: grid;
+            background-color: #849afa;
+            width: 250px;
+            height: 250px;
+            gap: 10px;
+            text-align: center;
+            align-items: center;
+            text-decoration: none;
+            
+        }
+
+        .hiperlink2 a {
+            display: grid;
+            background-color: #849afa;
+            width: 250px;
+            height: 250px;
+            gap: 10px;
+            text-align: center;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .hiperlink3 a {
+            display: grid;
+            background-color: #849afa;
+            width: 250px;
+            height: 250px;
+            gap: 10px;
+            text-align: center;
+            align-items: center;
+            text-decoration: none;
+   
+        }
+
+        .hiperlink4 a {
+            display: grid;
+            background-color:#849afa;
+            width: 250px;
+            height: 250px;
+            gap: 10px;
+            text-align: center;
+            align-items: center;
+            text-decoration:none;
+        }
+        
+        .Dedicações{
+            display: flex;
+            gap: 10px;
+            flex-direction: row;
+            text-decoration: none;
+        
+        }
+
+        .containerR {
+            
+            display: flex;
+            flex-direction: column;
+            text-align: center;
+            align-items: center;
+            gap: 75px;
+            max-width: 500px;
+            margin: 50px;
+
+        }
+
+        
